@@ -8,7 +8,7 @@
 ## 🌐 Portfolio Website
 
 A modern and responsive portfolio website showcasing my projects, skills, and experience as a Full-Stack Developer.
-🔗 Live Demo: https://portfolio-three-psi-80yu269utz.vercel.app/
+🔗 Live Demo: ![Portfolio Preview](https://portfolio-three-psi-80yu269utz.vercel.app/)
 
 ## 📱 React Native Expense Tracker
 
